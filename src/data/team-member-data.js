@@ -1,0 +1,58 @@
+export const teamMembers = [
+  {
+    name: "Christian",
+    role: "Président",
+    image: "/team/christian.webp",
+    phone: null,
+    email: null,
+  },
+  {
+    name: "Marie-Josée",
+    role: "Vice-présidente finances",
+    image: "/team/marie-Josee.webp",
+    phone: "819-564-9999",
+    email: null,
+  },
+  {
+    name: "Danys",
+    role: "Directeur des opérations",
+    image: "/team/danys.webp",
+    phone: "819-562-6767 #227",
+    email: "d.dube@ccbinc.ca",
+  },
+  {
+    name: "Pier-Luc",
+    role: "Directeur ventes et marketing",
+    image: "/team/pier-luc.webp",
+    phone: "819-562-6767 #250",
+    email: "dir-vente@ccbinc.ca",
+  },
+  {
+    name: "Alexanne",
+    role: "Partenaire d’affaires RH",
+    image: "/team/alexanne.webp",
+    phone: "819-562-6767 #255",
+    email: "rh@ccbinc.ca",
+  },
+  {
+    name: "Enya",
+    role: "Représentante aux ventes",
+    image: "/team/enya.webp",
+    phone: "819-212-7309",
+    email: "e.belleau@ccbinc.ca",
+  },
+  {
+    name: "Thierry",
+    role: "Représentant aux ventes",
+    image: "/team/thierry.webp",
+    phone: "819-562-6767 #255",
+    email: "rh@ccbinc.ca",
+  },
+  {
+    name: "Jade",
+    role: "Représentante aux ventes",
+    image: "team/feme.webp",
+    phone: "819-562-6767 #255",
+    email: "rh@ccbinc.ca",
+  },
+];
